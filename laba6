@@ -257,7 +257,7 @@ def main() -> None:
     keyboard.undo()
     keyboard.undo()
 
-    print("  redo (в буфере снова 'ab')")
+    print("  redo ")
     keyboard.redo()
 
     print("  спецкоманды: ctrl++, ctrl+-, ctrl+p")
