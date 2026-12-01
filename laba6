@@ -253,7 +253,7 @@ def main() -> None:
     keyboard.press("b")
     keyboard.press("c")
 
-    print("  дважды undo (в буфере должно остаться 'a')")
+    print("  дважды undo ")
     keyboard.undo()
     keyboard.undo()
 
