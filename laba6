@@ -222,8 +222,7 @@ class KeyboardStateSaver:
         self.serializer = serializer
 
     def save(self, keyboard: Keyboard, filepath: str) -> None: #снимок клавиатуры и содраняем 
-        data = {keys: self.serializer.to_dict(cmd)
-                for keys, cmd in keyboard.bindings.items()}
+        data = {keys: self.serializer.to_dict(cmd) for keys, cmd in keyboard.bindings.items()}
         self.storage.save(data, filepath) #создали снимок приаязок
 
     def load(self, keyboard: Keyboard, filepath: str) -> None:
