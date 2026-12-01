@@ -176,7 +176,7 @@ class CommandSerializer:
 
     def from_dict(self, data: dict) -> Command:
         type_name = data["type"]
-        factory = self._factories.get(type_name)
+        factory = self._factories.get(type_name)#ищем ыабрику в реестре
         if factory is None:
             raise ValueError(f"Неизвестный тип команды: {type_name}")
         return factory(data)
